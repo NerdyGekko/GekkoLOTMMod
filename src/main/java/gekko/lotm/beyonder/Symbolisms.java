@@ -13,6 +13,12 @@ public final class Symbolisms {
     public static final Symbolism MIND = Symbolism.of("mind");
     public static final Symbolism CONCEALMENT = Symbolism.of("concealment");
     public static final Symbolism TRANSFORMATION = Symbolism.of("transformation");
+    public static final Symbolism KNOWLEDGE = Symbolism.of("knowledge");
+    public static final Symbolism PRINCIPLES = Symbolism.of("principles");
+    public static final Symbolism EDUCATION = Symbolism.of("education");
+    public static final Symbolism LEARNING = Symbolism.of("learning");
+    public static final Symbolism ANALYSIS = Symbolism.of("analysis");
+    public static final Symbolism SPIRIT_WORLD_MENTOR = Symbolism.of("spirit world mentor");
 
     private Symbolisms() {
     }
