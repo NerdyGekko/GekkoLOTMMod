@@ -22,6 +22,13 @@ public class GekkoLotmMod implements ModInitializer {
 		// Proceed with mild caution.
 
 		LOGGER.info("Hello Fabric world!");
+
+		gekko.lotm.beyonder.BeyonderAttachments.init();
+
+		// This is how a real Pathway gets registered once it exists - see
+		// gekko.lotm.beyonder.example.ExamplePathway for the template to copy from.
+		// ExamplePathway itself is never registered; it's a reference only.
+		// gekko.lotm.beyonder.PathwayRegistry.register(gekko.lotm.beyonder.example.ExamplePathway.build());
 	}
 
 	public static Identifier id(String path) {
